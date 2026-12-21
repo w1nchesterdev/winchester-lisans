@@ -57,25 +57,39 @@
                                  "sha256":  "eed5801788ec7485f1bf29dab28c38b22acc40d32024ea261d4e25e811cefdde",
                                  "size":  695296
                              },
-                     "cr":  {
-                                "version":  "2026.12.21",
-                                "file":  "WincCARE.exe",
-                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/cr-20261221-131354/cr.exe",
-                                "sha256":  "5ab19dd787d332f6d8fbee3fceb5cea3bef4c17e3f9c66b703e7751fd20293ec",
-                                "size":  534016
-                            },
                      "fb":  {
                                 "version":  "2026.12.21",
                                 "file":  "WincFPS.exe",
                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/fb-20261221-132411/fb.exe",
                                 "sha256":  "896adf08aa167e091d8a60316a89773368cb663cce2159f643628cf08f91d29a",
                                 "size":  573440
+                            },
+                     "cr":  {
+                                "version":  "2026.12.21",
+                                "file":  "WincCARE.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/cr-20261221-172425/cr.exe",
+                                "sha256":  "d929a8ecdc3f79e669d38226ffb6631af164c51058b43359628944c6cb3c33b9",
+                                "size":  579584
+                            },
+                     "nt":  {
+                                "version":  "2026.12.21",
+                                "file":  "WincNIGHT.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/nt-20261221-172428/nt.exe",
+                                "sha256":  "5a09d1ab9f998f75040f5622229d13c27a764a64ca4412884c1182d7eb9c500c",
+                                "size":  402432
+                            },
+                     "sn":  {
+                                "version":  "2026.12.21",
+                                "file":  "WincSOUND.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/sn-20261221-172430/sn.exe",
+                                "sha256":  "da70312e7f6856d644388c95fe101800595d52dd84512147642035caf2347852",
+                                "size":  517120
                             }
                  },
     "launcher":  {
-                     "build":  16,
-                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261219-214828/launcher.exe",
-                     "sha256":  "3ec1f2dd1996618ef8c2dbe35a66fa8d8de0f6abf740dbbb550b47737664c844",
-                     "size":  692224
+                     "build":  17,
+                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261221-172433/launcher.exe",
+                     "sha256":  "517aa4280e8b5648774c0e4bafbaaa3136556a439cbc1b1593dc50934b7c79b6",
+                     "size":  695808
                  }
 }
