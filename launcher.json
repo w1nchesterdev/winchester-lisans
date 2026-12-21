@@ -50,13 +50,6 @@
                                 "sha256":  "3f550d2ec3059f1ea9de6d25e4aa067865354daa1018ac49c9a4ebb429e49381",
                                 "size":  712704
                             },
-                     "dpi":  {
-                                 "version":  "2026.12.19",
-                                 "file":  "WincDPI.exe",
-                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261219-215035/dpi.exe",
-                                 "sha256":  "eed5801788ec7485f1bf29dab28c38b22acc40d32024ea261d4e25e811cefdde",
-                                 "size":  695296
-                             },
                      "fb":  {
                                 "version":  "2026.12.21",
                                 "file":  "WincFPS.exe",
@@ -84,7 +77,14 @@
                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/sn-20261221-172430/sn.exe",
                                 "sha256":  "da70312e7f6856d644388c95fe101800595d52dd84512147642035caf2347852",
                                 "size":  517120
-                            }
+                            },
+                     "dpi":  {
+                                 "version":  "2026.12.21",
+                                 "file":  "WincDPI.exe",
+                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261221-213528/dpi.exe",
+                                 "sha256":  "44be9097e1c0a4a58846b5e1cfcd307b7c0948569a7d1fda41b30ef5069f7fc2",
+                                 "size":  798208
+                             }
                  },
     "launcher":  {
                      "build":  18,
