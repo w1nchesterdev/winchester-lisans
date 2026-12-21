@@ -84,12 +84,19 @@
                                  "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261221-213528/dpi.exe",
                                  "sha256":  "44be9097e1c0a4a58846b5e1cfcd307b7c0948569a7d1fda41b30ef5069f7fc2",
                                  "size":  798208
-                             }
+                             },
+                     "ds":  {
+                                "version":  "2026.12.21",
+                                "file":  "WincDISPLAY.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/ds-20261221-213644/ds.exe",
+                                "sha256":  "6ec4f2ea7858550b2de329f7cee030b0abb8a5649ce9daee718642f869608282",
+                                "size":  466432
+                            }
                  },
     "launcher":  {
-                     "build":  18,
-                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261221-212042/launcher.exe",
-                     "sha256":  "954c0812f3a705a80edc3836edb85cf43f216593438803bceb9fea53293b2ee9",
-                     "size":  696832
+                     "build":  19,
+                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261221-213647/launcher.exe",
+                     "sha256":  "88b423c05821f99e748a2572175bf6b8eb27a5b4e94895029aa12e3c62ccd683",
+                     "size":  698368
                  }
 }
