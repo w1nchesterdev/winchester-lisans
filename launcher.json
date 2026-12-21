@@ -58,18 +58,18 @@
                                  "size":  695296
                              },
                      "fb":  {
-                                "version":  "2026.12.19",
+                                "version":  "2026.12.21",
                                 "file":  "WincFPS.exe",
-                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/fb-20261219-215038/fb.exe",
-                                "sha256":  "0755cdf70410d2fee7cdb437211eb9f6c3cc63f0e9b6f6cb438d9b92e9ecbda7",
-                                "size":  544256
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/fb-20261221-131348/fb.exe",
+                                "sha256":  "a8b196763c18305eafc8f85a814719340242dee842451f5256ce3fe069354ce3",
+                                "size":  547840
                             },
                      "cr":  {
-                                "version":  "2026.12.19",
+                                "version":  "2026.12.21",
                                 "file":  "WincCARE.exe",
-                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/cr-20261219-215041/cr.exe",
-                                "sha256":  "d760bb81e75fca61b91519444a7887ff7f8b90ff31383e8d81ad61897d8dd7a2",
-                                "size":  315392
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/cr-20261221-131354/cr.exe",
+                                "sha256":  "5ab19dd787d332f6d8fbee3fceb5cea3bef4c17e3f9c66b703e7751fd20293ec",
+                                "size":  534016
                             }
                  },
     "launcher":  {
