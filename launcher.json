@@ -88,9 +88,9 @@
                      "dpi":  {
                                  "version":  "2026.12.27",
                                  "file":  "WincDPI.exe",
-                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261227-204159/dpi.exe",
-                                 "sha256":  "eed38fcbf19a2ee7bd59052fe49bf1a5ca2b323bef4047ba0a9cf408f431d8e5",
-                                 "size":  809472
+                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261227-204741/dpi.exe",
+                                 "sha256":  "141baed9ce9e1a9283da258b2b795539712d3773330711061809c4a6449ca334",
+                                 "size":  807424
                              }
                  },
     "launcher":  {
